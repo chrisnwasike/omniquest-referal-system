@@ -1,0 +1,32 @@
+# Environment files
+.env
+
+# Logs
+logs/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Build files
+dist/
+build/
+
+# Cache
+cache/
+*.cache
